@@ -1,0 +1,42 @@
+.containerStyle {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: #f9f9f9;
+    box-sizing: border-box;
+}
+
+.userlist_title {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #333;
+        font-size: 30px;
+}
+
+.userlist_input {
+ width: 100%; 
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+    font-size: 16px;
+    outline: none;
+    box-sizing: border-box; 
+}
+
+.userlist {
+    list-style-type: none;
+  padding: 0;
+    margin: 0;   
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.userlist_item {
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+    background-color: #fff;
+   
+}
